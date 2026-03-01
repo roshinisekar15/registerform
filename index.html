@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Aari Work Registration</title>
+</head>
+<body>
+
+    <!-- Event Title -->
+    <h1>Aari Work Design Workshop 2026</h1>
+    <p>This workshop helps students and designers learn traditional and modern Aari embroidery techniques.</p>
+
+    <hr>
+
+    <!-- Event Information -->
+    <h2>Event Information</h2>
+    <ul>
+        <li><strong>Date:</strong> 15 April 2026</li>
+        <li><strong>Time:</strong> 9:30 AM – 3:30 PM</li>
+        <li><strong>Venue:</strong> Fashion Designing Hall</li>
+        <li><strong>Organizer:</strong> Aari Style Threads Academy</li>
+    </ul>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <h2>Registration Form</h2>
+
+    <!-- Added onsubmit popup -->
+    <form onsubmit="alert('Your Registration is Successful!'); return true;">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Name: <input type="text" required><br><br>
+            Email: <input type="email" required><br><br>
+            Phone: <input type="tel" required><br><br>
+            Date of Birth: <input type="date"><br><br>
+
+            Gender:
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Other
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Workshop Selection</legend>
+
+            Select Course:
+            <select required>
+                <option value="">--Select--</option>
+                <option>Basic Aari Embroidery</option>
+                <option>Bridal Blouse Designing</option>
+                <option>Advanced Aari Techniques</option>
+                <option>Kids Dress Embroidery</option>
+            </select>
+
+            <br><br>
+
+            Mode:
+            <input type="radio" name="mode" required> Offline
+            <input type="radio" name="mode"> Online
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Details</legend>
+
+            College/Company:
+            <input type="text"><br><br>
+
+            Upload Previous Work:
+            <input type="file"><br><br>
+
+            Expectations:
+            <br>
+            <textarea rows="4" cols="40"></textarea>
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" required> I confirm that the above details are correct.
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+    <hr>
+
+    <h2>Registered Participants</h2>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Course</th>
+            <th>Mode</th>
+        </tr>
+        <tr>
+            <td>Roshini</td>
+            <td>roshini@gmail.com</td>
+            <td>9876543210</td>
+            <td>Basic Aari Embroidery</td>
+            <td>Offline</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <footer>
+        <p>Contact: aaristylethreads@gmail.com</p>
+        <p>Help Desk: +91 91234 56789</p>
+        <p>&copy; 2026 Aari Style Threads. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
